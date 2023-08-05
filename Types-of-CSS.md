@@ -40,4 +40,4 @@ function userCardComponent(){
 }
 ```
 
-## Internal CSS
+# Internal CSS
