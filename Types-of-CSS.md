@@ -14,12 +14,15 @@ An inline CSS is used to apply a unique style to a single HTML element. It uses 
 ```
 
 In React:
+1. 
 ```
 function MyComponent(){
 
 return <div style={{ color: 'blue', lineHeight : 10, padding: 20 }}> Inline Styled Component</div>
 
 }
+```
+2.
 ```
 const cardStyles = {
 bio: {
