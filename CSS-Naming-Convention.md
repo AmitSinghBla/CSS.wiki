@@ -46,3 +46,11 @@ Lets understand with an example.
 ```
 .stick-man--red {    }
 ```
+5. This time the element has been modified. Now, we have stick-men of different head sizes.
+The .stick-man represents the Block , .stick-man__head the element.
+```
+.stick-man__head--small {   }
+```
+```
+.stick-man__head--big {   }
+```
