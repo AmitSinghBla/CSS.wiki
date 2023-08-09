@@ -23,13 +23,25 @@ Wrong:
 Block Element Modifier
 BEM attempts to divide the overall user interface into small reusable components.
 Lets understand with an example.
-1. The stick-man represents a component, such as a block of design.
+1. The stick-man represents a component, such as a **Block** of design.
 (In the real world, this ‘block’ could represent a site navigation, header, footer, or any other block of design.)
 2. Ideal class name for this component would be stick-man.
 ```
-.stick-man {   }
+.stick-man {    }
 ```
-3. For instance, the stick-man has a head, two gorgeous arms, and feet. The head , feet, and arms are all elements within the component.
+3. For instance, the stick-man has a head, two gorgeous arms, and feet. The head , feet, and arms are all **Elements** within the component.
 ```
-.stick-man__head {   }
+.stick-man__head {    }
+```
+```
+.stick-man__arms {    }
+```
+.stick-man__feet {    }
+```
+4. What if the stick-man was **Modified** and we could have a blue or a red stick- man? 
+```
+.stick-man--blue {    }
+```
+```
+.stick-man--red {    }
 ```
