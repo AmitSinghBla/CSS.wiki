@@ -13,3 +13,10 @@ div {
   opacity: 0.3;
 }
 ```
+
+## background-image
+```
+body {
+  background-image: url("paper.gif");
+}
+```
