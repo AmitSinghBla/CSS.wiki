@@ -9,8 +9,7 @@ Instead, do this:
 .red-box {   border: 1px solid red;}
 ```
 
-Also, it is consistent with the CSS property names.
-
+Also, it is consistent with the CSS property names.          
 Correct:
 ```
 .some-class {   font-weight: 10em}
