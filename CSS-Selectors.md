@@ -36,5 +36,17 @@ p.center {
   color: red;
 }
 ```
+HTML elements can also refer to more than one class.
+In this example the <p> element will be styled according to class="center" and to class="large": 
+```
+<p class="center large">This paragraph refers to two classes.</p>
+```
 
-# 
+# Universal Selector
+The universal selector (*) selects all HTML elements on the page.
+```
+* {
+  text-align: center;
+  color: blue;
+}
+```
