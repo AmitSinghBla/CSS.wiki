@@ -9,3 +9,32 @@ p {
 }
 ```
 
+# id Selector
+The id selector uses the id attribute of an HTML element to select a specific element. To select an element with a specific id, write a hash (#) character, followed by the id of the element. 
+The CSS rule below will be applied to the HTML element with id="para1": 
+```
+#para1 {
+  text-align: center;
+  color: red;
+}
+```
+
+# class Selector
+The class selector selects HTML elements with a specific class attribute. To select elements with a specific class, write a period (.) character, followed by the class name.
+All HTML elements with class="center" will be red and center-aligned: 
+```
+.center {
+  text-align: center;
+  color: red;
+}
+```
+You can also specify that only specific HTML elements should be affected by a class.
+In this example only <p> elements with class="center" will be red and center-aligned: 
+```
+p.center {
+  text-align: center;
+  color: red;
+}
+```
+
+# 
