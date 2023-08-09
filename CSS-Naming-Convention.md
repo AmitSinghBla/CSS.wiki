@@ -36,6 +36,7 @@ Lets understand with an example.
 ```
 .stick-man__arms {    }
 ```
+```
 .stick-man__feet {    }
 ```
 4. What if the stick-man was **Modified** and we could have a blue or a red stick- man? 
