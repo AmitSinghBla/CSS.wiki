@@ -50,3 +50,30 @@ The universal selector (*) selects all HTML elements on the page.
   color: blue;
 }
 ```
+
+# Grouping Selector
+The grouping selector selects all the HTML elements with the same style definitions.
+```
+h1 {
+  text-align: center;
+  color: red;
+}
+
+h2 {
+  text-align: center;
+  color: red;
+}
+
+p {
+  text-align: center;
+  color: red;
+}
+```
+It will be better to group the selectors, to minimize the code.
+```
+h1, h2, p {
+  text-align: center;
+  color: red;
+}
+```
+
