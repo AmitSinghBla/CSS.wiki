@@ -39,5 +39,23 @@ body {
   background-repeat: no-repeat;
 }
 ```
-
+## background-attachment
+Specify that the background image should be fixed:
+```
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+}
+```
+The background image should scroll with the rest of the page:
+```
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: scroll;
+}
+```
 
