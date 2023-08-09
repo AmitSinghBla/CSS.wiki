@@ -10,6 +10,7 @@ Instead, do this:
 ```
 
 Also, it is consistent with the CSS property names.
+
 Correct:
 ```
 .some-class {   font-weight: 10em}
