@@ -1,7 +1,7 @@
 All elements in an HTML document can be both parents and children, except for the _**body**_ which can only be a parent.
 A div can be a child of the body or another div. A paragraph, heading, or other element can also be a child of the body or another div.
 
-# Example
+# Example 1
 HTML:
 ```
 <html>
@@ -42,4 +42,47 @@ div .a {
 }
 ```
 <img width="370" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/adb4b26f-f837-449a-a2d0-35a3432b15f2">
+
+
+# Example 2
+HTML:
+```
+<html>
+    <head>
+        <title>Parent and child elements</title>
+        <link rel="stylesheet" href="theme.css" type="text/css"/>
+    </head>
+     <body>
+      <div>
+        <p class="first">1st PARAGRAPH</p>
+        <p class="second">2nd PARAGRAPH</p>
+      </div>
+    </body>
+</html>
+```
+CSS:
+```
+div {
+  background: grey;
+  margin: 2rem;
+  outline-style: dashed;
+  padding: 10px;
+}
+
+div p.first {
+  background: pink;
+  color: black;
+  outline-style: solid;
+  font-family: sans-serif;
+}
+
+div p.second {
+  background: lightblue;
+  color: green;
+  font-family: cursive;
+}
+```
+<img width="371" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/69e37ad5-c9a4-428f-b7c9-6948fe83c1f2">
+
+
 
