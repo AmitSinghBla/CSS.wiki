@@ -35,7 +35,7 @@ div .a {
     color: black
 }
 .mydiv p{
-    color: blue;
+    color: black;
 }
 .mydiv .mytext{
     color: yellow;
@@ -45,7 +45,8 @@ div p.mytext{
 }
 
 ```
-<img width="223" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/42c90869-cc33-459e-b565-431fcee01852">
+<img width="221" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/553af69e-75ac-42eb-b84c-9422fda007c9">
+
 
 
 # Example 2
