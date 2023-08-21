@@ -3,7 +3,7 @@ A div can be a child of the body or another div. A paragraph, heading, or other 
 
 # Example 1
 HTML:
-```
+```html
 <html>
     <head>
         <title>Parent and child elements</title>
@@ -23,7 +23,7 @@ HTML:
 </html>
 ```
 CSS:
-```
+```css
 p{
     color: blue;
 }
@@ -46,7 +46,7 @@ div .a {
 
 # Example 2
 HTML:
-```
+```html
 <html>
     <head>
         <title>Parent and child elements</title>
@@ -61,7 +61,7 @@ HTML:
 </html>
 ```
 CSS:
-```
+```css
 div {
   background: grey;
   margin: 2rem;
