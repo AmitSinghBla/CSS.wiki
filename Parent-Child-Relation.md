@@ -35,11 +35,15 @@ div .a {
     color: black
 }
 .mydiv p{
-    color: purple;
+    color: blue;
 }
 .mydiv .mytext{
-    color: green;
+    color: yellow;
 }
+div p.mytext{
+    background-color: red
+}
+
 ```
 <img width="370" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/adb4b26f-f837-449a-a2d0-35a3432b15f2">
 
