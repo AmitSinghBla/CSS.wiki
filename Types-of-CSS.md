@@ -1,6 +1,6 @@
 # Inline CSS
 An inline CSS is used to apply a unique style to a single HTML element. It uses the style attribute of an HTML element.
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
