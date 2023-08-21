@@ -45,7 +45,7 @@ div p.mytext{
 }
 
 ```
-<img width="370" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/adb4b26f-f837-449a-a2d0-35a3432b15f2">
+<img width="223" alt="image" src="https://github.com/AmitSinghBla/CSS/assets/73498711/42c90869-cc33-459e-b565-431fcee01852">
 
 
 # Example 2
