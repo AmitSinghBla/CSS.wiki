@@ -15,7 +15,7 @@ An inline CSS is used to apply a unique style to a single HTML element. It uses 
 
 In React:
 
-```
+```html
 function MyComponent(){
 
 return <div style={{ color: 'blue', lineHeight : 10, padding: 20 }}> Inline Styled Component</div>
@@ -23,7 +23,7 @@ return <div style={{ color: 'blue', lineHeight : 10, padding: 20 }}> Inline Styl
 }
 ```
 
-```
+```html
 const cardStyles = {
 bio: {
     marginLeft: 10,
@@ -42,7 +42,7 @@ function userCardComponent(){
 
 # Internal CSS
 An internal CSS is used to define a style for a single HTML page. An internal CSS is defined in the head section of an HTML page, within a style element.
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -63,7 +63,7 @@ p{color: red;}
 ```
 # External CSS
 An external style sheet is used to define the style for many HTML pages. To use an external style sheet, add a link to it in the <head> section of each HTML page.
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -78,7 +78,7 @@ An external style sheet is used to define the style for many HTML pages. To use 
 </html>
 ```
 style.css
-```
+```html
 body {
   background-color: powderblue;
 }
