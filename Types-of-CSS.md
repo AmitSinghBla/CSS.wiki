@@ -78,7 +78,7 @@ An external style sheet is used to define the style for many HTML pages. To use 
 </html>
 ```
 style.css
-```html
+```css
 body {
   background-color: powderblue;
 }
